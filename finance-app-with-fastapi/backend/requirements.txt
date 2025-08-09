@@ -1,0 +1,9 @@
+fastapi
+pydantic
+typing
+passlib
+bcrypt
+uvicorn
+sqlalchemy
+python-jose
+python-dotenv
